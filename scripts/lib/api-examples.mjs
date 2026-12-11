@@ -182,7 +182,7 @@ cd free-llm-api-hub/packages/mcp
 npm ci --ignore-scripts
 node src/index.js`;
 
-const MCP_TEXT = 'The same data is available to an MCP client (Claude Desktop, an IDE agent) through the server in `packages/mcp` of the repository: search providers, read one entry, check freshness, ask whether a provider is free, and get an OpenAI-client config. It is not published on npm; run it from a checkout:';
+const MCP_TEXT = 'The same data is available to an MCP client (Claude Desktop, an IDE agent) through the server in `packages/mcp` of the repository: search providers and free-model samples, read one entry, check freshness, ask whether a provider is free, and get an OpenAI-client config. It is published as `free-llm-api-hub-mcp` on npm; run it from a checkout:';
 
 // `code` in prose → <code>, with the rest escaped.
 const inlineHtml = (text, escapeText) => escapeText(text).replace(/`([^`]+)`/g, '<code>$1</code>');
